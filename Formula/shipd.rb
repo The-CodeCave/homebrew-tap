@@ -1,7 +1,7 @@
 class Shipd < Formula
   desc "CLI for the Shipd deployment control plane"
   homepage "https://releases.thecodecave.de/the-codecave-gmbh/shipd-cli"
-  version "0.1.63"
+  version "0.1.64"
   license :cannot_represent
 
   # This block is why `brew install` needs no Xcode or Command Line Tools.
@@ -24,29 +24,29 @@ class Shipd < Formula
   # The `on_macos`/`on_linux` stanzas below remain the fallback for a tag this
   # Homebrew does not know -- not for a failed fetch, which raises.
   bottle do
-    root_url "https://github.com/The-CodeCave/homebrew-tap/releases/download/shipd-v0.1.63"
+    root_url "https://github.com/The-CodeCave/homebrew-tap/releases/download/shipd-v0.1.64"
     rebuild 0
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "e28402249a474bbb17396445a494dd556790d28668d0eb19709cf21931c23a79"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e28402249a474bbb17396445a494dd556790d28668d0eb19709cf21931c23a79"
-    sha256 cellar: :any_skip_relocation, big_sur: "401e578c4a3ef408b12e0a57d1611b0edf7f25a5669c9e9e793d9635a5129b78"
-    sha256 cellar: :any_skip_relocation, sequoia: "401e578c4a3ef408b12e0a57d1611b0edf7f25a5669c9e9e793d9635a5129b78"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "d92433e20134ce70336be75cc44ae0e1693fedcbc9165816f10a326211ef8ddd"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "d661b0ff749e5720ccd75279cab0a762e3adbc9f8b5b2832e1895c79903e03a4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d661b0ff749e5720ccd75279cab0a762e3adbc9f8b5b2832e1895c79903e03a4"
+    sha256 cellar: :any_skip_relocation, big_sur: "e3e84f2575b3a212b66713298c8cfefa5cd16db916ef000db067d0f0c6104a35"
+    sha256 cellar: :any_skip_relocation, sequoia: "e3e84f2575b3a212b66713298c8cfefa5cd16db916ef000db067d0f0c6104a35"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "90d7158d12b57f65df55eafb42679e0758dac2a2cdc6ca830ac12ea1f3a513f4"
   end
 
   on_macos do
     on_arm do
-      url "https://releases.thecodecave.de/dl/the-codecave-gmbh/shipd-cli/releases/download/v0.1.63/shipd-aarch64-apple-darwin.tar.gz"
-      sha256 "56dd44d0541b4483cb927dc6bd58cb16120e362ba2fa7406e5619ebc707d01e1"
+      url "https://releases.thecodecave.de/dl/the-codecave-gmbh/shipd-cli/releases/download/v0.1.64/shipd-aarch64-apple-darwin.tar.gz"
+      sha256 "3a4bb4fb4aee8bf8b5a2ea3edecfa897e631d3fc9faf2d5abe2b0e1f16dbee14"
     end
     on_intel do
-      url "https://releases.thecodecave.de/dl/the-codecave-gmbh/shipd-cli/releases/download/v0.1.63/shipd-x86_64-apple-darwin.tar.gz"
-      sha256 "a7a17b5dc90d0d83fe7daa59023615102b4e208f691c15becc707a099896fc5e"
+      url "https://releases.thecodecave.de/dl/the-codecave-gmbh/shipd-cli/releases/download/v0.1.64/shipd-x86_64-apple-darwin.tar.gz"
+      sha256 "ac7fb816364e8037bf48aa1b1a28fec4cb76300d12aa88c348f7dd1328a232d7"
     end
   end
 
   on_linux do
-    url "https://releases.thecodecave.de/dl/the-codecave-gmbh/shipd-cli/releases/download/v0.1.63/shipd-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "eb313b0e7635a68fa0feb5c6daf6e2102a8d8263322d7ac6ed7912aefde6b6fb"
+    url "https://releases.thecodecave.de/dl/the-codecave-gmbh/shipd-cli/releases/download/v0.1.64/shipd-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "b74115f626b11859eb5960407cc507f25e4f14fdd7d18a99847e59a16683f5ff"
     depends_on arch: :x86_64
   end
 
